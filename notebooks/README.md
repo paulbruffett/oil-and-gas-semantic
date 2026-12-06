@@ -14,9 +14,9 @@ Interactive companions to the reference documentation.
   ways, and the SHACL shapes on planted faults. **One question, end to end**: the hero question traced
   from the catalog through the records, metric, rule and gold to a graded answer. **How it's
   instantiated**: GraphDB with Ontop, the knowledge generated onto Snowflake and Fabric (checked against
-  the ontology), their semantic models, and the three agents graded on the same nine questions. Launch it with the
-  command in the primer's "Run it" section, after exporting the variables listed in
-  [`.env.example`](../.env.example); sections whose runtime isn't available skip themselves.
+  the ontology), their semantic models, and the three agents graded on the same nine questions. Launch it with
+  [`notebooks/lab.sh`](./lab.sh), which exports the variables listed in [`.env.example`](../.env.example)
+  from `~/.config/oag` in its own shell; sections whose runtime isn't available skip themselves.
 
 ## Launch
 
